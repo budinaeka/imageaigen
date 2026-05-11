@@ -1,0 +1,170 @@
+[
+  {
+    "id": "story_349d0044849a59a7",
+    "jobId": "story_349d0044849a59a7",
+    "title": "pertandingan mu vs liverpool awalnya imbang 1 - 1 akhirnya mu menang 2-1",
+    "createdAt": "2026-05-11T14:57:44.129Z",
+    "updatedAt": "2026-05-11T14:57:44.129Z",
+    "taskId": "vidtask_a1ddc78306ef4215b0e8702c8aa3c3f2",
+    "status": "completed",
+    "videoUrl": "https://growthcircle.id/api/assets/ai-videos/ai/generated/video/2026/05/vidtask_a1ddc78306ef4215b0e8702c8aa3c3f2/0.mp4",
+    "model": "doubao-seedance-1-5-pro",
+    "script": "pertandingan mu vs liverpool awalnya imbang 1 - 1 akhirnya mu menang 2-1",
+    "artStyle": "cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting",
+    "stylePreset": "custom",
+    "heroSubject": "karakter di foto refference",
+    "mainLocation": "stadion old trafford man utd",
+    "aspectRatio": "16:9",
+    "panelCount": 1,
+    "referenceImageUrls": [
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-75ac1683661d8741.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_c7583f07943c463fb4a5ddc175d2d1a6/0.png"
+    ],
+    "storyboardFrameUrls": [
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_c7583f07943c463fb4a5ddc175d2d1a6/0.png"
+    ],
+    "useTransitionChain": false,
+    "stitchInterpolationChain": false,
+    "panels": [
+      {
+        "id": 1,
+        "title": "Panel 1",
+        "description": "pertandingan mu vs liverpool awalnya imbang 1 - 1 akhirnya mu menang 2-1",
+        "prompt": "[STYLE]: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting\n[CONVERSATION LANGUAGE]: Indonesian / Bahasa Indonesia\n[STYLE PRESET]: custom\n[HERO SUBJECT]: karakter di foto refference\n[MAIN LOCATION]: stadion old trafford man utd\n[SCENE 1]: pertandingan mu vs liverpool awalnya imbang 1 - 1 akhirnya mu menang 2-1\n[FRAME FORMAT]: Generate exactly ONE full-frame cinematic image for this scene, not a storyboard sheet, not a comic grid, not multiple panels.\n[INSTRUCTIONS]: Maintain visual continuity, clear subject staging, cinematic composition, single storyboard frame for an AI video sequence."
+      }
+    ],
+    "videoPrompt": "Create a cohesive short storyboard video.\nAspect ratio: 16:9.\nVisual style: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting.\nConversation/dialogue language: Indonesian / Bahasa Indonesia.\nStoryboard sequence:\nPanel 1: pertandingan mu vs liverpool awalnya imbang 1 - 1 akhirnya mu menang 2-1\nUse smooth cinematic transitions, consistent characters and locations, coherent beginning-middle-ending, no text overlays unless requested."
+  },
+  {
+    "id": "story_6ef3866774131996",
+    "jobId": "story_6ef3866774131996",
+    "title": "masih seri",
+    "createdAt": "2026-05-11T14:07:03.435Z",
+    "updatedAt": "2026-05-11T14:07:03.435Z",
+    "taskId": "stitched_7f84a02f9b81",
+    "status": "completed",
+    "videoUrl": "/uploads/storyboard-videos/full-story-3c5c612062ccf203.mp4",
+    "model": "interpolation-chain-stitch",
+    "script": "pertandingan manchaster united versus liverpool",
+    "artStyle": "cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting",
+    "stylePreset": "custom",
+    "heroSubject": "karakter di foto refference",
+    "mainLocation": "stadion old trafford man utd",
+    "aspectRatio": "16:9",
+    "panelCount": 6,
+    "referenceImageUrls": [
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-75ac1683661d8741.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_af1724e47d514c5cbcf813a84c4e4aec/0.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_70d3dba9dbd243419892474b660a9297/0.png"
+    ],
+    "storyboardFrameUrls": [
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_af1724e47d514c5cbcf813a84c4e4aec/0.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_70d3dba9dbd243419892474b660a9297/0.png"
+    ],
+    "useTransitionChain": true,
+    "stitchInterpolationChain": true,
+    "panels": [
+      {
+        "id": 1,
+        "title": "masih seri",
+        "description": "situasi skor 1 - 1 , menegangkan menunggu gol",
+        "prompt": "[STYLE]: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting\n[CONVERSATION LANGUAGE]: Indonesian / Bahasa Indonesia\n[STYLE PRESET]: custom\n[HERO SUBJECT]: karakter di foto refference\n[MAIN LOCATION]: stadion old trafford man utd\n[SCENE 1]: masih seri - situasi skor 1 - 1 , menegangkan menunggu gol\n[INSTRUCTIONS]: Maintain visual continuity, clear subject staging, cinematic composition, storyboard frame for an AI video sequence."
+      },
+      {
+        "id": 2,
+        "title": "man utd skor 2 - 1",
+        "description": "man utd mencetak gol men jadi 2 - 1, fan sorak sorai bergembira",
+        "prompt": "[STYLE]: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting\n[CONVERSATION LANGUAGE]: Indonesian / Bahasa Indonesia\n[STYLE PRESET]: custom\n[HERO SUBJECT]: karakter di foto refference\n[MAIN LOCATION]: stadion old trafford man utd\n[SCENE 2]: man utd skor 2 - 1 - man utd mencetak gol men jadi 2 - 1, fan sorak sorai bergembira\n[INSTRUCTIONS]: Maintain visual continuity, clear subject staging, cinematic composition, storyboard frame for an AI video sequence."
+      }
+    ],
+    "videoPrompt": "Transition-chain storyboard video.\nAspect ratio: 16:9.\nVisual style: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting.\nConversation/dialogue language: Indonesian / Bahasa Indonesia.\nOpening shot: masih seri — situasi skor 1 - 1 , menegangkan menunggu gol. Establish subject, location, mood, and visual continuity.\nTransition 1, masih seri → man utd skor 2 - 1: Start from \"situasi skor 1 - 1 , menegangkan menunggu gol\" and move into \"man utd mencetak gol men jadi 2 - 1, fan sorak sorai bergembira\". Describe clear camera movement, subject motion, continuity of character/location, and a smooth visual bridge.\nClosing shot: man utd skor 2 - 1 — man utd mencetak gol men jadi 2 - 1, fan sorak sorai bergembira. Hold the final frame with a gentle cinematic finish.\nUse coherent chronological flow, consistent characters and locations, natural camera movement, no text overlays unless requested."
+  },
+  {
+    "id": "story_0b88677dc4ba4fe5",
+    "jobId": "story_0b88677dc4ba4fe5",
+    "title": "Scene 1",
+    "createdAt": "2026-05-11T11:12:19.865Z",
+    "updatedAt": "2026-05-11T11:12:19.865Z",
+    "taskId": "stitched_f52f18eba060",
+    "status": "completed",
+    "videoUrl": "/uploads/storyboard-videos/full-story-3fc13fec4966f7dd.mp4",
+    "model": "interpolation-chain-stitch",
+    "script": "",
+    "artStyle": "cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting",
+    "stylePreset": "custom",
+    "heroSubject": "karakter di foto refference",
+    "mainLocation": "",
+    "aspectRatio": "16:9",
+    "panelCount": 3,
+    "referenceImageUrls": [
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-75ac1683661d8741.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_43c040e23a5b4ce08edf7ffce6b344c4/0.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_09aeebdf07734329a013f4446b098122/0.png"
+    ],
+    "storyboardFrameUrls": [
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_43c040e23a5b4ce08edf7ffce6b344c4/0.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_09aeebdf07734329a013f4446b098122/0.png"
+    ],
+    "useTransitionChain": true,
+    "stitchInterpolationChain": true,
+    "panels": [
+      {
+        "id": 1,
+        "title": "Scene 1",
+        "description": "skor 1-1",
+        "prompt": "[STYLE]: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting\n[STYLE PRESET]: custom\n[HERO SUBJECT]: karakter di foto refference\n[SCENE 1]: Scene 1 - skor 1-1\n[INSTRUCTIONS]: Maintain visual continuity, clear subject staging, cinematic composition, storyboard frame for an AI video sequence."
+      },
+      {
+        "id": 2,
+        "title": "Scene 2",
+        "description": "skor 2-1",
+        "prompt": "[STYLE]: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting\n[STYLE PRESET]: custom\n[HERO SUBJECT]: karakter di foto refference\n[SCENE 2]: Scene 2 - skor 2-1\n[INSTRUCTIONS]: Maintain visual continuity, clear subject staging, cinematic composition, storyboard frame for an AI video sequence."
+      }
+    ],
+    "videoPrompt": "Transition-chain storyboard video.\nAspect ratio: 16:9.\nVisual style: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting.\nOpening shot: Scene 1 — skor 1-1. Establish subject, location, mood, and visual continuity.\nTransition 1, Scene 1 → Scene 2: Start from \"skor 1-1\" and move into \"skor 2-1\". Describe clear camera movement, subject motion, continuity of character/location, and a smooth visual bridge.\nClosing shot: Scene 2 — skor 2-1. Hold the final frame with a gentle cinematic finish.\nUse coherent chronological flow, consistent characters and locations, natural camera movement, no text overlays unless requested."
+  },
+  {
+    "id": "story_d58a4fc846e093aa",
+    "jobId": "story_d58a4fc846e093aa",
+    "title": "posisi skor 1 - 1",
+    "createdAt": "2026-05-11T10:53:58.672Z",
+    "updatedAt": "2026-05-11T10:53:58.672Z",
+    "taskId": "stitched_8d2114b445bb",
+    "status": "completed",
+    "videoUrl": "/uploads/storyboard-videos/full-story-27fff8e4de4c6855.mp4",
+    "model": "interpolation-chain-stitch",
+    "script": "ketika pertandingan manutd melawan liverpool di stadion old trafford",
+    "artStyle": "cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting",
+    "stylePreset": "custom",
+    "heroSubject": "karakter di foto refference",
+    "mainLocation": "",
+    "aspectRatio": "16:9",
+    "panelCount": 6,
+    "referenceImageUrls": [
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-75ac1683661d8741.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_26f1d51dd4124c059dbc26ced5298937/0.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_7b1d351ed9ee49a6821fc06a3b066781/0.png"
+    ],
+    "storyboardFrameUrls": [
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_26f1d51dd4124c059dbc26ced5298937/0.png",
+      "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_7b1d351ed9ee49a6821fc06a3b066781/0.png"
+    ],
+    "useTransitionChain": true,
+    "stitchInterpolationChain": true,
+    "panels": [
+      {
+        "id": 1,
+        "title": "posisi skor 1 - 1",
+        "description": "menegangkan dibposisi 1 - 1",
+        "prompt": "[STYLE]: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting\n[STYLE PRESET]: custom\n[HERO SUBJECT]: karakter di foto refference\n[SCENE 1]: posisi skor 1 - 1 - menegangkan dibposisi 1 - 1\n[INSTRUCTIONS]: Maintain visual continuity, clear subject staging, cinematic composition, storyboard frame for an AI video sequence."
+      },
+      {
+        "id": 2,
+        "title": "MU skor 2 - 1",
+        "description": "sorak sorai MU menggolkan jadi 2 - 1",
+        "prompt": "[STYLE]: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting\n[STYLE PRESET]: custom\n[HERO SUBJECT]: karakter di foto refference\n[SCENE 2]: MU skor 2 - 1 - sorak sorai MU menggolkan jadi 2 - 1\n[INSTRUCTIONS]: Maintain visual continuity, clear subject staging, cinematic composition, storyboard frame for an AI video sequence."
+      }
+    ],
+    "videoPrompt": "Transition-chain storyboard video.\nAspect ratio: 16:9.\nVisual style: cinematic production storyboard, consistent characters, dynamic camera movement, clean lighting.\nOpening shot: posisi skor 1 - 1 — menegangkan dibposisi 1 - 1. Establish subject, location, mood, and visual continuity.\nTransition 1, posisi skor 1 - 1 → MU skor 2 - 1: Start from \"menegangkan dibposisi 1 - 1\" and move into \"sorak sorai MU menggolkan jadi 2 - 1\". Describe clear camera movement, subject motion, continuity of character/location, and a smooth visual bridge.\nClosing shot: MU skor 2 - 1 — sorak sorai MU menggolkan jadi 2 - 1. Hold the final frame with a gentle cinematic finish.\nUse coherent chronological flow, consistent characters and locations, natural camera movement, no text overlays unless requested."
+  }
+]

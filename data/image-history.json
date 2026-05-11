@@ -1,0 +1,74 @@
+[
+  {
+    "id": "img_6047e7bd8e908bf0",
+    "title": "Custom settings prompt",
+    "createdAt": "2026-05-11T14:48:08.936Z",
+    "updatedAt": "2026-05-11T14:48:08.936Z",
+    "imageUrl": "https://growthcircle.id/api/assets/ai-images/custom.png",
+    "prompt": "Custom settings prompt",
+    "size": "1:1",
+    "taskId": "imgtask_custom",
+    "status": "completed",
+    "referenceImageUrl": "",
+    "referenceImageUrls": []
+  },
+  {
+    "id": "img_788e44dabb2b0f23",
+    "title": "Workspace hijau emerald",
+    "createdAt": "2026-05-11T14:48:08.925Z",
+    "updatedAt": "2026-05-11T14:48:08.925Z",
+    "imageUrl": "https://growthcircle.id/api/assets/ai-images/sample.png",
+    "prompt": "Workspace hijau emerald",
+    "size": "1:1",
+    "taskId": "imgtask_123",
+    "status": "completed",
+    "referenceImageUrl": "https://imageaigen.budinaeka.my.id/uploads/references/reference-abc123.png",
+    "referenceImageUrls": [
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-abc123.png",
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-def456.jpg"
+    ]
+  },
+  {
+    "id": "img_0383605049ff1043",
+    "title": "A candid, documentary-style photograph from inside the crowded stands of Old ...",
+    "createdAt": "2026-05-11T09:05:29.708Z",
+    "updatedAt": "2026-05-11T09:05:29.708Z",
+    "imageUrl": "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_fd8a2d65194d426da0455e6b23ff687a/0.png",
+    "prompt": "A candid, documentary-style photograph from inside the crowded stands of Old Trafford stadium during a night Premier League match between Manchester United and Liverpool. In the foreground, a young male Manchester United fan (wearing the red TeamViewer-sponsored 2023/24 home jersey) is shown from the chest up, looking toward the pitch with focused attention. He is surrounded by a dense, packed crowd of thousands of other fans, all wearing red jerseys and scarves. One fan next to him is holding up a smartphone, filming the scene. The massive, floodlit pitch is visible below, with players engaged in the match appearing small. Across the stadium, the large electronic scoreboard displays 'OLD TRAFFORD END' and other LED banners are lit up. Overlaid on the top of the image are the official Sky Sports live broadcast graphics: the top-left corner has the Sky Sports Premier League logo, the word 'LIVE', and a small flag. The top-center score bug shows 'MUN [MU crest] 2 - 1 LIV [Liverpool crest]' and '78:15' match time. High-angle perspective, dramatic night lighting, atmospheric crowd noise, documentary style, realistic stadium feel. pakai wajah gambar referensi terlampir. ganti tulisan dada \"team viewer jadi \"team APCOVE mentor\"",
+    "size": "3:4",
+    "taskId": "imgtask_fd8a2d65194d426da0455e6b23ff687a",
+    "status": "completed",
+    "referenceImageUrl": "https://imageaigen.budinaeka.my.id/uploads/references/reference-e4e01702a99f6da4.png",
+    "referenceImageUrls": [
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-e4e01702a99f6da4.png"
+    ]
+  },
+  {
+    "id": "img_df1f07e43bf66365",
+    "title": "A candid, documentary-style photograph from inside the crowded stands of Old ...",
+    "createdAt": "2026-05-11T08:06:21.023Z",
+    "updatedAt": "2026-05-11T08:06:21.023Z",
+    "imageUrl": "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_2238a746fb6441538b8a570f8ccbb925/0.png",
+    "prompt": "A candid, documentary-style photograph from inside the crowded stands of Old Trafford stadium during a night Premier League match between Manchester United and Liverpool. In the foreground, a young male Manchester United fan (wearing the red TeamViewer-sponsored 2023/24 home jersey) is shown from the chest up, looking toward the pitch with focused attention. He is surrounded by a dense, packed crowd of thousands of other fans, all wearing red jerseys and scarves. One fan next to him is holding up a smartphone, filming the scene. The massive, floodlit pitch is visible below, with players engaged in the match appearing small. Across the stadium, the large electronic scoreboard displays 'OLD TRAFFORD END' and other LED banners are lit up. Overlaid on the top of the image are the official Sky Sports live broadcast graphics: the top-left corner has the Sky Sports Premier League logo, the word 'LIVE', and a small flag. The top-center score bug shows 'MUN [MU crest] 2 - 1 LIV [Liverpool crest]' and '78:15' match time. High-angle perspective, dramatic night lighting, atmospheric crowd noise, documentary style, realistic stadium feel. pakai wajah gambar referensi terlampir",
+    "size": "3:4",
+    "taskId": "imgtask_2238a746fb6441538b8a570f8ccbb925",
+    "status": "completed",
+    "referenceImageUrl": "https://imageaigen.budinaeka.my.id/uploads/references/reference-e4e01702a99f6da4.png",
+    "referenceImageUrls": [
+      "https://imageaigen.budinaeka.my.id/uploads/references/reference-e4e01702a99f6da4.png"
+    ]
+  },
+  {
+    "id": "img_45443c21d113e31e",
+    "title": "poster dokter hewan indonesia futuristik mengucapkan 'selamat hari senin, sem...",
+    "createdAt": "2026-05-10T22:31:37.183Z",
+    "updatedAt": "2026-05-10T22:31:37.183Z",
+    "imageUrl": "https://growthcircle.id/api/assets/ai-images/ai/generated/2026/05/imgtask_6a3e5415a7cd43e194756712d85fca35/0.png",
+    "prompt": "poster dokter hewan indonesia futuristik mengucapkan 'selamat hari senin, semangat berkerja, perbaiki niat hanya untuk ibadah' latar belakang pedesaan",
+    "size": "9:16",
+    "taskId": "imgtask_6a3e5415a7cd43e194756712d85fca35",
+    "status": "completed",
+    "referenceImageUrl": "",
+    "referenceImageUrls": []
+  }
+]
